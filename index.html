@@ -1,0 +1,589 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Waste2Watts · Waste to gas & soil · Morocco</title>
+<link rel="icon" href="mark.svg" type="image/svg+xml">
+<meta name="description" content="Waste2Watts turns olive mill wastewater and poultry manure into bottled biogas and bio-fertilizer in Morocco.">
+<meta property="og:title" content="Waste2Watts">
+<meta property="og:image" content="w2w_poster.jpg">
+<meta name="claude:search" content="Waste2Watts startup website that turns olive mill wastewater and poultry manure into bottled biogas and bio-fertilizer in Morocco. Visitors switch between English, French and Arabic, watch an animated explainer, see the MVP and commercial hub, follow a live sensor dashboard, request a waste pickup and order biogas cylinders. Green and amber clean-energy design like a cleantech landing page.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700&family=Inter:wght@400;500;600&family=Cairo:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#f5f7f6,#0c1613);--card:light-dark(#ffffff,#13211d);--ink:light-dark(#17211e,#e8efec);--mut:light-dark(#56645f,#9db1aa);--line:light-dark(#dde5e1,#24362f);--forest:#0b3b2e;--em:#12805c;--leaf:#3fa77a;--amb:#e3a21a;--ambl:light-dark(#fcf1d8,#3a2c0c);--mint:light-dark(#e4f1ea,#17342a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+html[lang=ar] body{font-family:Cairo,Inter,sans-serif}
+h1,h2,h3{font-family:Poppins,Cairo,sans-serif;line-height:1.08;margin:0 0 .4em}
+html[lang=ar] h1,html[lang=ar] h2,html[lang=ar] h3{font-family:Cairo,sans-serif;line-height:1.3}
+h2{font-size:clamp(28px,4vw,42px)}p{margin:0 0 1em}
+.wrap{max-width:1240px;margin:0 auto;padding:0 20px}
+section{padding:72px 0}a{color:inherit}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 20px;border-radius:999px;border:0;font:600 15px Inter,Cairo,sans-serif;cursor:pointer;text-decoration:none;background:var(--amb);color:#1b1404}
+.btn.g{background:var(--em);color:#fff}.btn.o{background:transparent;border:1.5px solid currentColor;color:inherit}
+.btn:focus-visible,input:focus-visible,select:focus-visible,button:focus-visible{outline:3px solid var(--amb);outline-offset:2px}
+.lead{font-size:18px;color:var(--mut);max-width:62ch}.tag{font:600 13px Inter,Cairo,sans-serif;color:var(--em);margin-bottom:8px}
+.note{font-size:13px;color:var(--mut)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+header{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;gap:16px;min-height:64px}
+.brand{display:flex;align-items:center;gap:8px;font:700 21px Poppins,sans-serif;text-decoration:none;color:var(--forest)}
+.brand b{color:var(--amb)}
+nav{display:flex;gap:18px;margin-inline-start:auto;font-size:14px;font-weight:500;flex-wrap:wrap}
+nav a{text-decoration:none;color:var(--mut)}nav a:hover{color:var(--em)}
+.lang{display:flex;border:1px solid var(--line);border-radius:999px;overflow:hidden}
+.lang button{border:0;background:none;color:var(--ink);font:600 13px Inter,Cairo,sans-serif;min-width:44px;min-height:36px;cursor:pointer}
+.lang button[aria-pressed=true]{background:var(--forest);color:#fff}
+@media(max-width:980px){nav{display:none}}
+</style>
+<header><div class="wrap">
+  <a class="brand" href="#top" aria-label="Waste2Watts"><img src="mark.svg" width="38" height="38" alt=""><span style="color:light-dark(#0b3b2e,#e8efec)">Waste<b>2</b>Watts</span></a>
+  <nav>
+    <a href="#how" data-t="nHow"></a><a href="#mvp" data-t="nMvp"></a><a href="#hub" data-t="nHub"></a><a href="#outlook" data-t="nOut"></a><a href="#dash" data-t="nDash"></a><a href="#pickup" data-t="nPick"></a><a href="#order" data-t="nOrder"></a><a href="#team" data-t="nTeam"></a>
+  </nav>
+  <div class="lang" role="group" aria-label="Language"><button data-l="en">EN</button><button data-l="fr">FR</button><button data-l="ar">ع</button></div>
+</div></header>
+
+<style>
+#top{background:var(--forest);color:#fff;padding:0;position:relative;overflow:hidden}
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:40px;align-items:center;padding:56px 20px 64px}
+.hero h1{font-size:clamp(36px,5.2vw,58px);margin-bottom:18px}
+.hero h1 em{font-style:normal;color:var(--amb)}
+.hero .lead{color:#cfe2d9}
+.hero .acts{display:flex;gap:12px;flex-wrap:wrap;margin:24px 0}
+.hero .ph{display:flex;gap:10px;align-items:center;color:#cfe2d9;font-size:15px}
+.hero .ph a{color:#fff;font-weight:600}
+.fig{position:relative;border-radius:20px;overflow:hidden;box-shadow:0 20px 50px rgba(0,0,0,.35)}
+.fig img{display:block;width:100%;height:auto}
+.fig figcaption{position:absolute;inset-inline:12px;bottom:12px;background:rgba(11,59,46,.88);border:1px solid var(--amb);border-radius:12px;padding:10px 14px;font-size:14px}
+@media(max-width:860px){.hero{grid-template-columns:1fr}}
+</style>
+<section id="top"><div class="wrap hero">
+  <div>
+    <div class="tag" style="color:var(--amb)" data-t="heroTag"></div>
+    <h1 data-t="heroH" data-html></h1>
+    <p class="lead" data-t="heroP"></p>
+    <div class="acts"><a class="btn" href="#order" data-t="ctaOrder"></a><a class="btn o" href="#pickup" data-t="ctaPick"></a><a class="btn o" href="#film" data-t="ctaFilm"></a></div>
+    <div class="ph"><span data-t="callUs"></span> <a href="tel:+21269365964" dir="ltr">+212 69365964</a></div>
+  </div>
+  <figure class="fig"><img src="scene.jpg" alt="Illustration of an olive mill releasing wastewater next to a poultry farm and depleted soil" width="1600" height="900"><figcaption data-t="heroCap"></figcaption></figure>
+</div></section>
+
+<style>
+.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:28px}
+.st{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px}
+.st b{display:block;font:700 clamp(26px,3vw,36px) Poppins,Cairo,sans-serif;color:var(--em)}
+.st.a b{color:#b97a08}
+.st p{margin:6px 0 8px;font-size:15px}.st small{font-size:13px;color:var(--mut)}
+.st small a{color:var(--em)}
+@media(max-width:900px){.stats{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:480px){.stats{grid-template-columns:1fr}}
+</style>
+<section id="problem"><div class="wrap">
+  <div class="tag" data-t="pTag"></div>
+  <h2 data-t="pH"></h2>
+  <p class="lead" data-t="pP"></p>
+  <div class="stats" id="stats"></div>
+</div></section>
+
+<style>
+#film{background:var(--forest);color:#fff}
+.player{background:#08281f;border-radius:20px;overflow:hidden;border:1px solid #1d5443}
+.player svg{display:block;width:100%;height:auto;background:#0f3d30}
+.pbar{display:flex;align-items:center;gap:12px;padding:12px 16px;flex-wrap:wrap}
+.pbar button{background:var(--amb);border:0;border-radius:999px;min-width:44px;min-height:44px;font-weight:700;cursor:pointer;color:#1b1404}
+.chap{display:flex;gap:6px;flex:1}
+.chap i{flex:1;height:6px;border-radius:3px;background:#1d5443;overflow:hidden;cursor:pointer}
+.chap i span{display:block;height:100%;width:0;background:var(--amb)}
+.cap{min-height:64px;padding:4px 16px 18px;font-size:17px;color:#e6f2ec}
+.cap b{color:var(--amb);display:block;font:600 15px Poppins,Cairo,sans-serif}
+.sc{opacity:0;transition:opacity .7s}.s1 .k1,.s2 .k2,.s3 .k3,.s4 .k4,.s5 .k5{opacity:1}
+@keyframes flow{to{stroke-dashoffset:-40}}@keyframes up{0%{transform:translateY(0);opacity:0}20%{opacity:1}100%{transform:translateY(-90px);opacity:0}}
+@keyframes drive{0%{transform:translateX(-260px)}100%{transform:translateX(330px)}}@keyframes fill{from{transform:scaleY(.1)}to{transform:scaleY(1)}}
+@keyframes grow{from{transform:scaleY(0)}to{transform:scaleY(1)}}@keyframes flick{50%{transform:scale(1.08,.92)}}@keyframes wave{0%{opacity:0;r:4}60%{opacity:.9}100%{opacity:0;r:34}}
+.fl{stroke-dasharray:10 10;animation:flow 1s linear infinite}
+.bub{animation:up 2.6s ease-in infinite}.truck{animation:drive 6s ease-in-out infinite}
+.cyl{transform-box:fill-box;transform-origin:bottom;animation:fill 2.4s ease-out infinite alternate}
+.spr{transform-box:fill-box;transform-origin:bottom;animation:grow 2.5s ease-out infinite alternate}
+.fla{transform-box:fill-box;transform-origin:bottom;animation:flick .5s ease-in-out infinite}
+.wv{animation:wave 2s ease-out infinite}
+</style>
+<section id="film"><div class="wrap">
+  <div class="tag" style="color:var(--amb)" data-t="fTag"></div>
+  <h2 data-t="fH"></h2>
+  <div class="player">
+    <svg id="scene" class="s1" viewBox="0 0 960 420" role="img" aria-label="Animated explainer of the Waste2Watts process">
+      <defs><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#103f4a"/><stop offset="1" stop-color="#e9a65b"/></linearGradient></defs>
+      <rect width="960" height="420" fill="url(#sky)"/>
+      <circle cx="820" cy="80" r="34" fill="#f6d27a" opacity=".85"/>
+      <path d="M0 300 Q160 250 320 290 T640 280 T960 290 V420 H0Z" fill="#7a5a33"/>
+      <path d="M0 330 Q240 300 480 330 T960 325 V420 H0Z" fill="#a8794a"/>
+      <!-- scene 1: olive mill dumping wastewater -->
+      <g class="sc k1">
+        <rect x="120" y="190" width="200" height="120" fill="#c9a77a"/><path d="M110 195 L220 140 L330 195Z" fill="#9b4a2f"/>
+        <rect x="150" y="235" width="40" height="40" fill="#5b3d22"/><rect x="250" y="230" width="44" height="80" fill="#4a321c"/>
+        <text x="220" y="180" fill="#fff" font-size="16" text-anchor="middle" font-family="Poppins">Olive mill</text>
+        <path class="fl" d="M320 285 C380 290 420 320 520 330 S700 345 820 340" stroke="#2a1d12" stroke-width="12" fill="none"/>
+        <g fill="#556b2f"><circle cx="620" cy="250" r="30"/><circle cx="650" cy="240" r="26"/><circle cx="600" cy="236" r="22"/></g><rect x="618" y="262" width="8" height="40" fill="#5b3d22"/>
+        <text x="640" y="385" fill="#fff" font-size="15" text-anchor="middle" font-family="Inter">margines → soil & water</text>
+      </g>
+      <!-- scene 2: poultry farm, manure, butane at night -->
+      <g class="sc k2">
+        <rect x="430" y="200" width="300" height="100" fill="#d9d4c7"/><path d="M420 205 L580 150 L740 205Z" fill="#8c8c8c"/>
+        <g fill="#f3d36b"><rect x="460" y="230" width="30" height="16"/><rect x="520" y="230" width="30" height="16"/><rect x="580" y="230" width="30" height="16"/><rect x="640" y="230" width="30" height="16"/></g>
+        <path d="M200 320 Q260 250 330 320Z" fill="#4a3420"/><text x="265" y="345" fill="#fff" font-size="15" text-anchor="middle" font-family="Inter">poultry manure</text>
+        <g fill="#2f74c0"><rect x="760" y="255" width="22" height="45" rx="8"/><rect x="788" y="255" width="22" height="45" rx="8"/><rect x="816" y="255" width="22" height="45" rx="8"/></g>
+        <text x="800" y="320" fill="#fff" font-size="14" text-anchor="middle" font-family="Inter">butane 12 kg</text>
+        <text x="580" y="185" fill="#fff" font-size="16" text-anchor="middle" font-family="Poppins">Poultry farm</text>
+      </g>
+      <!-- scene 3: collection truck to hub -->
+      <g class="sc k3">
+        <rect x="700" y="170" width="190" height="130" rx="10" fill="#0b3b2e"/><text x="795" y="240" fill="#fff" font-size="18" text-anchor="middle" font-family="Poppins">W2W HUB</text>
+        <g class="truck"><rect x="200" y="250" width="120" height="50" rx="6" fill="#e3a21a"/><rect x="320" y="262" width="44" height="38" rx="6" fill="#12805c"/><circle cx="230" cy="304" r="12" fill="#222"/><circle cx="340" cy="304" r="12" fill="#222"/><text x="260" y="281" font-size="13" text-anchor="middle" fill="#1b1404" font-family="Inter">OMW + manure</text></g>
+      </g>
+      <!-- scene 4: digest and bottle -->
+      <g class="sc k4">
+        <rect x="150" y="150" width="200" height="160" rx="14" fill="#2b2f2e" stroke="#9aa" stroke-width="3"/>
+        <rect x="160" y="210" width="180" height="92" rx="8" fill="#7a5a33"/>
+        <g fill="#cfe8dc"><circle class="bub" cx="200" cy="290" r="6"/><circle class="bub" style="animation-delay:.6s" cx="250" cy="295" r="5"/><circle class="bub" style="animation-delay:1.2s" cx="300" cy="288" r="7"/><circle class="bub" style="animation-delay:1.8s" cx="230" cy="292" r="4"/></g>
+        <path class="fl" d="M350 180 H470 V240 H560" stroke="#3fa77a" stroke-width="10" fill="none"/>
+        <rect x="470" y="225" width="70" height="60" rx="8" fill="#12805c"/><text x="505" y="300" fill="#fff" font-size="13" text-anchor="middle" font-family="Inter">scrub + compress</text>
+        <g><rect x="600" y="200" width="40" height="100" rx="14" fill="#556"/><rect class="cyl" x="604" y="206" width="32" height="90" rx="12" fill="#e3a21a"/>
+        <rect x="660" y="200" width="40" height="100" rx="14" fill="#556"/><rect class="cyl" style="animation-delay:.8s" x="664" y="206" width="32" height="90" rx="12" fill="#e3a21a"/>
+        <rect x="720" y="200" width="40" height="100" rx="14" fill="#556"/><rect class="cyl" style="animation-delay:1.6s" x="724" y="206" width="32" height="90" rx="12" fill="#e3a21a"/></g>
+        <text x="680" y="330" fill="#fff" font-size="15" text-anchor="middle" font-family="Inter">bottled biomethane</text>
+        <text x="250" y="140" fill="#fff" font-size="16" text-anchor="middle" font-family="Poppins">Digester</text>
+      </g>
+      <!-- scene 5: value out -->
+      <g class="sc k5">
+        <rect x="110" y="230" width="90" height="70" rx="8" fill="#556"/><path class="fla" d="M155 230 C135 205 150 185 155 165 C165 190 178 200 155 230Z" fill="#f59b1a"/>
+        <text x="155" y="325" fill="#fff" font-size="15" text-anchor="middle" font-family="Inter">warm brooders</text>
+        <rect x="380" y="240" width="70" height="60" rx="6" fill="#e4f1ea"/><text x="415" y="275" font-size="12" text-anchor="middle" fill="#0b3b2e" font-family="Inter">bio-fert</text>
+        <g fill="#3fa77a"><path class="spr" d="M500 300 q8 -40 0 -60 q-6 30 0 60z"/><path class="spr" style="animation-delay:.4s" d="M540 300 q8 -50 0 -70 q-6 40 0 70z"/><path class="spr" style="animation-delay:.8s" d="M580 300 q8 -40 0 -55 q-6 30 0 55z"/></g>
+        <text x="540" y="325" fill="#fff" font-size="15" text-anchor="middle" font-family="Inter">richer soil</text>
+        <rect x="720" y="200" width="150" height="100" rx="10" fill="#0b3b2e" stroke="#e3a21a"/><polyline points="735,280 760,260 785,270 810,235 850,245" fill="none" stroke="#e3a21a" stroke-width="4"/>
+        <circle class="wv" cx="700" cy="190" r="4" fill="none" stroke="#e3a21a" stroke-width="3"/>
+        <text x="795" y="325" fill="#fff" font-size="15" text-anchor="middle" font-family="Inter">live carbon data</text>
+      </g>
+    </svg>
+    <div class="pbar"><button id="play" aria-label="Pause">❚❚</button><div class="chap" id="chap"><i><span></span></i><i><span></span></i><i><span></span></i><i><span></span></i><i><span></span></i></div></div>
+    <div class="cap" id="cap" aria-live="polite"></div>
+  </div>
+</div></section>
+
+<style>
+.flow{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px;margin-top:28px}
+.fs{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px;position:relative}
+.fs .n{width:40px;height:40px;border-radius:50%;display:grid;place-items:center;background:var(--forest);color:#fff;font:700 15px Poppins;margin-bottom:12px}
+.fs.o .n{background:var(--amb);color:#1b1404}
+.fs h3{font-size:17px}.fs p{font-size:14.5px;color:var(--mut);margin:0}
+@media(max-width:900px){.flow{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+<section id="how"><div class="wrap">
+  <div class="tag" data-t="hTag"></div><h2 data-t="hH"></h2><p class="lead" data-t="hP"></p>
+  <div class="flow" id="flow"></div>
+</div></section>
+
+<style>
+#mvp{background:var(--mint)}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px;margin-top:24px}
+.pic{background:var(--card);border-radius:18px;overflow:hidden;border:1px solid var(--line)}.pic img{display:block;width:100%;height:auto}
+.pic p{padding:12px 16px;margin:0;font-size:14px;color:var(--mut)}
+.bud{background:var(--card);border-radius:18px;border:1px solid var(--line);padding:20px;margin-top:24px}
+.row{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:12px;padding:8px 0;border-bottom:1px solid var(--line);font-size:15px}
+.row:last-child{border:0;font-weight:700}.row .bar{grid-column:1/-1;height:6px;border-radius:3px;background:var(--line)}.row .bar span{display:block;height:100%;border-radius:3px;background:var(--em)}
+.row.new .bar span{background:var(--amb)}
+@media(max-width:860px){.two{grid-template-columns:1fr}}
+</style>
+<section id="mvp"><div class="wrap">
+  <div class="tag" data-t="mTag"></div><h2 data-t="mH"></h2><p class="lead" data-t="mP"></p>
+  <div class="two">
+    <figure class="pic" style="margin:0"><img src="mvp_diagram.jpg" alt="System diagram of the 1,000 litre MVP: mixing drum, IBC digester, scrubber, storage bag, burner and fertilizer drum" width="1344" height="756"><p data-t="mDiag"></p></figure>
+    <figure class="pic" style="margin:0"><img src="mvp_photo.jpg" alt="Concept mock-up of the assembled test unit with yellow mixing drum, caged IBC tank, solar panel, blue scrubber and gas bag" width="1100" height="816"><p data-t="mPhoto"></p></figure>
+  </div>
+  <div class="bud"><h3 data-t="mBud"></h3><div id="bud"></div><p class="note" data-t="mBudN"></p></div>
+</div></section>
+
+
+<style>
+#outlook{background:var(--forest);color:#fff}
+#outlook video{display:block;width:100%;height:auto;border-radius:18px;border:1px solid #1d5443;background:#08281f}
+.ol{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:18px}
+.ol div{background:#0f4a39;border-radius:14px;padding:16px}.ol b{display:block;color:var(--amb);font:700 15px Poppins,Cairo,sans-serif}.ol span{font-size:14.5px;color:#cfe2d9}
+@media(max-width:760px){.ol{grid-template-columns:1fr}}
+</style>
+<section id="outlook"><div class="wrap">
+  <div class="tag" style="color:var(--amb)" data-t="olTag"></div><h2 data-t="olH"></h2><p class="lead" style="color:#cfe2d9" data-t="olP"></p>
+  <video src="w2w_film.mp4" poster="w2w_poster.jpg" controls muted playsinline loop preload="metadata" aria-label="Video: from the 1,000 litre demo to a commercial hub and three hubs by year 5"></video>
+  <div class="ol" id="ol"></div>
+</div></section>
+<style>
+#hub .kpis{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin:28px 0}
+.kp{background:var(--forest);color:#fff;border-radius:16px;padding:20px}.kp b{display:block;font:700 clamp(24px,2.8vw,34px) Poppins,Cairo,sans-serif;color:var(--amb)}.kp span{font-size:14px;color:#cfe2d9}
+.econ{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:24px}
+.box{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px}
+.sc4{display:flex;flex-direction:column;gap:10px;margin-top:8px}
+.sb{display:grid;grid-template-columns:7.5em minmax(0,1fr) 5.5em;gap:10px;align-items:center;font-size:14px}
+.sb i{height:18px;border-radius:9px;background:var(--line);overflow:hidden}.sb i span{display:block;height:100%;background:var(--em)}
+.sb.hi i span{background:var(--amb)}
+@media(max-width:900px){#hub .kpis{grid-template-columns:repeat(2,minmax(0,1fr))}.econ{grid-template-columns:1fr}}
+</style>
+<section id="hub"><div class="wrap">
+  <div class="tag" data-t="cTag"></div><h2 data-t="cH"></h2><p class="lead" data-t="cP"></p>
+  <div class="kpis" id="kpis"></div>
+  <div class="econ">
+    <div class="box"><h3 data-t="cEcon"></h3><div id="pl"></div></div>
+    <div class="box"><h3 data-t="cScen"></h3><p class="note" data-t="cScenP"></p><div class="sc4" id="scen"></div></div>
+  </div>
+  <p class="note" style="margin-top:14px" data-t="cNote"></p>
+</div></section>
+
+<style>
+#dash{background:#0a1f19;color:#e6f2ec}
+#dash .lead{color:#a9c4b9}
+.dsel{display:flex;gap:8px;flex-wrap:wrap;margin:18px 0}
+.dsel button{background:#123a2e;color:#e6f2ec;border:1px solid #1f5544;border-radius:999px;min-height:44px;padding:0 16px;font:600 14px Inter,Cairo,sans-serif;cursor:pointer}
+.dsel button[aria-pressed=true]{background:var(--amb);color:#1b1404;border-color:var(--amb)}
+.dg{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px}
+.dc{background:#102c24;border:1px solid #1f4c3e;border-radius:14px;padding:16px}
+.dc span{font-size:13px;color:#a9c4b9}.dc b{display:block;font:700 28px Poppins,sans-serif;color:#fff;margin-top:4px}.dc small{color:var(--amb);font-size:13px}
+.dc.live b::after{content:"";display:inline-block;width:9px;height:9px;border-radius:50%;background:#3fdc8b;margin-inline-start:8px;vertical-align:middle;animation:blink 1.4s infinite}
+@keyframes blink{50%{opacity:.2}}
+.chart{background:#102c24;border:1px solid #1f4c3e;border-radius:14px;padding:16px;margin-top:12px}
+.chart svg{display:block;width:100%;height:180px}
+.feed{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px;margin-top:12px}
+.feed ul{list-style:none;padding:0;margin:8px 0 0;font-size:14px}.feed li{padding:8px 0;border-bottom:1px solid #1f4c3e;display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.feed li button{background:var(--amb);border:0;border-radius:999px;padding:4px 10px;font-weight:600;cursor:pointer;min-height:32px}
+.feed input{background:#0a1f19;color:#fff;border:1px solid #1f4c3e;border-radius:8px;min-height:32px;padding:0 6px;font-size:14px}
+@media(max-width:1000px){.dg{grid-template-columns:repeat(2,minmax(0,1fr))}.feed{grid-template-columns:1fr}}
+</style>
+<section id="dash"><div class="wrap">
+  <div class="tag" style="color:var(--amb)" data-t="dTag"></div><h2 data-t="dH"></h2><p class="lead" data-t="dP"></p>
+  <div class="dsel" id="dsel"></div>
+  <div class="dg" id="dg"></div>
+  <div class="chart"><div style="display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap"><b data-t="dChart"></b><span class="note" style="color:#a9c4b9" data-t="dDemo"></span></div><svg id="spark" aria-label="Gas output trend"></svg></div>
+  <div class="feed">
+    <div class="dc"><b style="font-size:18px" data-t="dPick"></b><ul id="fPick"></ul></div>
+    <div class="dc"><b style="font-size:18px" data-t="dOrd"></b><ul id="fOrd"></ul></div>
+  </div>
+</div></section>
+
+<style>
+.formw{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:32px;align-items:start}
+form{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px}
+form label{display:flex;flex-direction:column;gap:6px;font-size:14px;font-weight:600}
+form .full{grid-column:1/-1}
+input,select,textarea{font:16px Inter,Cairo,sans-serif;min-height:46px;padding:0 12px;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink)}
+textarea{padding:10px 12px;min-height:80px}
+.ok{grid-column:1/-1;background:var(--mint);border-radius:12px;padding:12px 14px;font-size:15px;display:none}
+.ok.show{display:block}
+.chips{display:flex;gap:8px;flex-wrap:wrap}.chips label{flex-direction:row;align-items:center;border:1.5px solid var(--line);border-radius:999px;padding:8px 14px;min-height:44px;cursor:pointer;font-weight:500}
+.chips input{min-height:auto}
+.chips label:has(input:checked){border-color:var(--em);background:var(--mint)}
+.prods{display:grid;gap:12px;margin-top:16px}.prod{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px;display:grid;grid-template-columns:56px minmax(0,1fr) auto;gap:14px;align-items:center}
+.prod .cy{width:44px;height:64px;border-radius:14px;background:var(--amb);margin:auto;box-shadow:inset -8px 0 0 rgba(0,0,0,.12)}
+.prod b{font-size:20px;font-family:Poppins,Cairo,sans-serif;color:var(--em)}
+@media(max-width:860px){.formw{grid-template-columns:1fr}form{grid-template-columns:1fr}}
+</style>
+<section id="pickup"><div class="wrap formw">
+  <div><div class="tag" data-t="kTag"></div><h2 data-t="kH"></h2><p class="lead" data-t="kP"></p>
+    <ol id="kSteps" style="padding-inline-start:20px;color:var(--mut)"></ol></div>
+  <form id="fp" novalidate>
+    <label class="full"><span data-t="fType"></span>
+      <div class="chips"><label><input type="radio" name="wt" id="wt1" value="omw" checked> <span data-t="wOmw"></span></label><label><input type="radio" name="wt" id="wt2" value="manure"> <span data-t="wMan"></span></label></div></label>
+    <label><span data-t="fName"></span><input id="pName" required autocomplete="name"></label>
+    <label><span data-t="fOrg"></span><input id="pOrg" required></label>
+    <label><span data-t="fQty"></span><input id="pQty" type="number" min="1" step="1" required inputmode="numeric"></label>
+    <label><span data-t="fUnit"></span><select id="pUnit"><option value="m3">m³</option><option value="t">t</option></select></label>
+    <label><span data-t="fReg"></span><select id="pReg"></select></label>
+    <label><span data-t="fPhone"></span><input id="pPhone" type="tel" required autocomplete="tel" dir="ltr"></label>
+    <label><span data-t="fDate"></span><input id="pDate" type="date"></label>
+    <label><span data-t="fSlot"></span><select id="pSlot"></select></label>
+    <button class="btn g full" type="submit" data-t="fSend"></button>
+    <div class="ok" id="pOk" role="status"></div>
+  </form>
+</div></section>
+
+<section id="order" style="background:var(--ambl)"><div class="wrap formw">
+  <div><div class="tag" data-t="oTag"></div><h2 data-t="oH"></h2><p class="lead" data-t="oP"></p>
+    <div class="prods" id="prods"></div>
+    <p class="note" style="margin-top:12px" data-t="oSafe"></p>
+    <a class="btn g" href="tel:+21269365964"><span data-t="oCall"></span> <span dir="ltr">+212 69365964</span></a></div>
+  <form id="fo" novalidate>
+    <label class="full"><span data-t="oWho"></span><select id="oWho"></select></label>
+    <label><span data-t="oProd"></span><select id="oProd"></select></label>
+    <label><span data-t="oQty"></span><input id="oQty" type="number" min="1" value="4" inputmode="numeric"></label>
+    <label><span data-t="fName"></span><input id="oName" required autocomplete="name"></label>
+    <label><span data-t="fPhone"></span><input id="oPhone" type="tel" required autocomplete="tel" dir="ltr"></label>
+    <label><span data-t="fReg"></span><select id="oReg"></select></label>
+    <label><span data-t="oAddr"></span><input id="oAddr" required></label>
+    <div class="full" style="display:flex;justify-content:space-between;align-items:center;font-size:18px;font-weight:700"><span data-t="oTot"></span><span id="oTotal" dir="ltr"></span></div>
+    <button class="btn full" type="submit" data-t="oSend"></button>
+    <div class="ok" id="oOk" role="status"></div>
+  </form>
+</div></section>
+
+<style>
+.mk{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:24px}
+.mk div{border-radius:18px;padding:22px;color:#fff;background:var(--forest)}.mk div:nth-child(2){background:var(--em)}.mk div:nth-child(3){background:var(--amb);color:#1b1404}
+.mk b{display:block;font:700 clamp(26px,3vw,38px) Poppins,Cairo,sans-serif}
+.val{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px;margin-top:24px}
+.val div{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px;font-size:14px}.val b{display:block;font-size:15px;color:var(--em)}
+@media(max-width:860px){.mk{grid-template-columns:1fr}.val{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+<section id="market"><div class="wrap">
+  <div class="tag" data-t="tTag"></div><h2 data-t="tH"></h2>
+  <div class="mk" id="mk"></div>
+  <h3 style="margin-top:40px" data-t="vH"></h3>
+  <div class="val" id="val"></div>
+</div></section>
+
+<style>
+#team{background:var(--forest);color:#fff}
+.tm{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin-top:24px}
+.tp{background:#0f4a39;border-radius:18px;padding:20px}
+.tp .av{width:96px;height:96px;border-radius:50%;object-fit:cover;background:var(--amb);display:grid;place-items:center;font:700 30px Poppins;color:#1b1404;margin-bottom:12px}
+.tp h3{font-size:20px}.tp p{color:#cfe2d9;font-size:15px;margin:0}.tp .r{color:var(--amb);font-weight:600;margin-bottom:8px}
+@media(max-width:860px){.tm{grid-template-columns:1fr}}
+footer{background:#06261d;color:#a9c4b9;padding:32px 0;font-size:14px}
+footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+</style>
+<section id="team"><div class="wrap">
+  <div class="tag" style="color:var(--amb)" data-t="tmTag"></div><h2 data-t="tmH"></h2><p class="lead" style="color:#cfe2d9" data-t="tmP"></p>
+  <div class="tm" id="tm"></div>
+</div></section>
+<footer><div class="wrap"><span>© 2026 Waste2Watts · Ben Guerir · El Kelâa des Sraghna · Souss-Massa</span><span dir="ltr">+212 69365964 · www.waste2watts.com</span><span data-t="foot"></span></div></footer>
+
+<script>
+{
+const M={be_day:113,biogas_d:3050,fert_d:9.6,co2_d:5.1,capex:"16.3",rev:"6.31",ebitda:"2.97",margin:47,payback:5.5};
+const T={
+en:{wa:"Send on WhatsApp",waMsg:"Ready: tap the button to send it to us on WhatsApp, or call us.",nOut:"Future outlook",olTag:"Video · From demo to commercial scale",olH:"From a 1,000 L demo to three hubs",olP:"Watch our MVP in Ben Guerir grow into a 3,000 m³ commercial hub, then a network of three hubs by year 5.",ol:[["Step 1 · Demo","1,000 L MVP, bottling included, Ben Guerir"],["Step 2 · Commercial","3,000 m³ hub in El Kelâa: 113 bottle-equivalents of gas a day"],["Step 3 · Outlook","Three hubs by year 5: ≈19 M MAD revenue a year"]],nHow:"How it works",nMvp:"MVP",nHub:"Commercial hub",nDash:"Live dashboard",nPick:"Waste pickup",nOrder:"Order gas",nTeam:"Team",
+heroTag:"Circular agri-energy · Morocco",heroH:"Olive mill & poultry waste in.<br><em>Clean gas & rich soil out.</em>",heroP:"We collect olive mill wastewater (margines) and poultry manure, digest them together, and sell bottled biomethane, bio-fertilizer and sensor-verified carbon data.",
+ctaOrder:"Order biogas",ctaPick:"Request a waste pickup",ctaFilm:"Watch how it works",callUs:"Call or WhatsApp:",heroCap:"Today: mills dump toxic wastewater while poultry farms buy gas and soils starve.",
+pTag:"The problem",pH:"Two wastes, one broken cycle",pP:"Morocco's olive and poultry sectors are growing fast. Their waste and their energy bills are growing with them.",
+fTag:"Animated explainer",fH:"From waste to watts in 30 seconds",
+hTag:"How it works",hH:"Five steps, one loop",hP:"20% olive mill wastewater and 80% poultry manure, balanced to a C:N ratio of 26–34, digested without oxygen.",
+mTag:"Minimum viable product · Ben Guerir",mH:"The 1,000 L drum-scale pilot, with bottling",mP:"Our MVP proves the full chain at drum scale: mixing, digestion, H₂S scrubbing, CO₂ washing, low-pressure bottling, fertilizer separation and live sensors.",
+mDiag:"System design: five modules from waste intake to gas, fertilizer and data.",mPhoto:"Concept mock-up of Test Unit 01, modelled on the unit we worked with in Nigeria.",mBud:"MVP budget: 20,000 MAD",mBudN:"Amber rows are new: bottling adds 8,000 MAD to the original 12,000 MAD build. Expected output ≈ 0.5 m³ biogas per day.",
+cTag:"Full-scale commercial hub",cH:"One 3,000 m³ hub per waste cluster",cP:"Centralized hub near El Kelâa des Sraghna / Ben Guerir: 20 t poultry litter + 5 m³ margines a day, upgraded and compressed into cylinders.",
+cEcon:"Year-1 steady-state economics (MAD)",cScen:"Payback depends on gas price",cScenP:"Price per 12-kg-butane energy equivalent. Households pay 50 MAD for subsidized butane; the state adds about 78 MAD per bottle (April 2026).",
+cNote:"All hub figures are projections built from published yields and stated assumptions; they will be updated with MVP results.",
+dTag:"Prototype · IoT dashboard",dH:"Every hub, live",dP:"Solar-powered sensors log gas flow, pH, temperature, fertilizer stock and carbon credits. Pickup requests and gas orders from this website appear here in real time.",
+dChart:"Gas output, last 24 readings",dDemo:"Demo data: simulated sensors",dPick:"Latest pickup requests",dOrd:"Latest gas orders",
+dGas:"Biogas today",dPh:"Digester pH",dTemp:"Temperature",dFert:"Fertilizer stock",dCo2:"Carbon credits (month)",
+kTag:"For olive mills & poultry farms",kH:"Request a free waste pickup",kP:"Tell us how much waste you have. We confirm your pickup time by phone within 24 hours.",
+kS:["Submit your waste type and quantity","We confirm the pickup time by phone","Our tanker or tipper collects on site","Your waste becomes gas and fertilizer"],
+fType:"Waste type",wOmw:"Olive mill wastewater (margines)",wMan:"Poultry manure / litter",fName:"Your name",fOrg:"Mill or farm name",fQty:"Quantity",fUnit:"Unit",fReg:"Region",fPhone:"Phone",fDate:"Preferred date",fSlot:"Preferred time",fSend:"Send pickup request",
+slots:["Morning (8–12)","Afternoon (12–17)","Any time"],regs:["Ben Guerir","El Kelâa des Sraghna","Marrakech","Souss-Massa"],
+pOk:"Thank you. Request saved: we will call you to confirm the pickup time.",pLocal:"Saved on this device for the demo: we will call you to confirm.",err:"Please fill in every field.",
+oTag:"Gas-as-a-Service",oH:"Order biogas cylinders",oP:"Clean, scrubbed biomethane delivered and connected by our technician. Pay on delivery.",
+oSafe:"Our cylinders are certified high-pressure steel cylinders. Only Waste2Watts technicians connect and swap them.",oCall:"Call to order",
+oWho:"I am a…",whos:["Poultry farm","Hammam","Restaurant / bakery","Household"],oProd:"Cylinder",oQty:"Number of cylinders",oAddr:"Delivery address",oTot:"Estimated total",oSend:"Place order",
+oOk:"Order received. We will call you to confirm delivery.",
+prods:[["Pro cylinder · 13 kg biomethane","≈ the energy of one 12 kg butane bottle",110],["Home cylinder · 6.5 kg","≈ half a 12 kg butane bottle",30]],
+tTag:"Market",tH:"How big this can get",vH:"What each customer gets",
+mk:[["TAM","11.8 bn MAD/yr","Morocco's 12-kg butane market: 235.7 million bottles in 2024 at 50 MAD"],["SAM","≈ 589 M MAD/yr","Gas we could make from all Moroccan broiler litter and olive mill wastewater, at 110 MAD per bottle-equivalent"],["SOM","≈ 19 M MAD/yr","Three hubs by year 5: Ben Guerir, El Kelâa des Sraghna, Souss-Massa"]],
+val:[["Olive mills","Free, legal margines removal"],["Poultry farms","Cheaper night heat, manure taken away"],["Hammams & restaurants","Unsubsidized gas at a lower price"],["Crop farmers","Certified bio-fertilizer"],["Exporters","Sensor-verified carbon data"]],
+tmTag:"Team",tmH:"Engineering, soil science and finance",tmP:"We met in the Master's programme at UM6P Africa Business School, in our entrepreneurship class. Our different backgrounds became Waste2Watts.",
+team:[["Olufemi Soole","Co-founder · Engineering & supply chain","Agricultural engineering & prototyping; supply chain at Nestlé Morocco; links to local mills."],["Emmanuel Atilola","Co-founder · Soil science & finance","Soil scientist optimizing the bio-fertilizer; financial-sector pricing and unit economics."],["Prof. Saida Tayibi","Research advisor","College of Agricultural Sciences, UM6P. Guides our research and lab validation."]],
+foot:"Prototype website · Master's startup presentation",
+flow:[["Collect","Margines and poultry manure from clustered mills and farms."],["Mix","20:80 blend at C:N 26–34 in the pre-mixing tank."],["Digest","Insulated digester turns the mix into biogas without oxygen."],["Clean & bottle","H₂S and CO₂ removed, gas compressed into cylinders."],["Use","Gas to brooders, fertilizer to fields, data to buyers."]],
+stats:[["2.0 M t","Olives harvested in Morocco in 2025-26 (+111%)","Ministry of Agriculture via Industries.ma","https://industries.ma/olives-le-maroc-retrouve-les-2-millions-de-tonnes/"],["≈685,000 m³","Olive mill wastewater produced in Morocco each year","EEET (2023), citing Massadeh et al.","https://yadda.icm.edu.pl/yadda/element/bwmeta1.element.baztech-08511079-7292-4130-ac67-a7e26bed0a36/c/30_Ghizlane_Study_EEET_2023_5.pdf"],["8,929","Broiler farms; 542 M broiler chicks hatched in 2025","FISA via Morocco World News","https://www.moroccoworldnews.com/2026/04/288437/moroccans-now-eat-23-6-kg-of-poultry-per-person-annually/"],["10k–500k MAD","Fine for illegal discharge under Water Law 36-15","Challenge.ma, art. 98","https://www.challenge.ma/des-amendes-salees-attendent-les-unites-de-trituration-polluantes-289378/"]],
+kpi:[["113","bottles-equivalent of gas per day"],["6.3 GWh","clean heat per year"],["3,500 t","bio-fertilizer per year"],["1,875 t","CO₂e avoided per year"]],
+pl:[["Revenue","6.31 M"],["Variable costs","−1.60 M"],["Fixed costs","−1.74 M"],["EBITDA (47%)","2.97 M"],["Capex","16.3 M"],["Payback","5.5 years"]],
+scen:[["50 MAD","33.6 yrs"],["75 MAD","10.7 yrs"],["110 MAD (base)","5.5 yrs"],["128 MAD","4.4 yrs"]],
+bud:["1,000 L IBC reactor, 200 L mixer & stand","Iron-sponge H₂S scrubber, gas bag & burner","Solar IoT telemetry & flow sensors","Bio-fertilizer separation kit","Plumbing, valves, pressure trap & insulation","30-day waste logistics & seed OPEX","CO₂ water-scrub column","Small biogas compressor (≈10 bar fill)","2 certified small cylinders, regulator & safety valves","Total"],
+hubs:["Ben Guerir MVP (1,000 L)","El Kelâa hub (planned)","Souss-Massa hub (planned)"],
+pending:"Awaiting call",confirm:"Set time",none:"Nothing yet: submit a form below to see it here.",
+filmCap:[["1 · Olive mills","Each season, mills release margines that poison soil and water."],["2 · Poultry farms","Farms burn bottled gas every night and pile up manure."],["3 · Collection","Our trucks collect both wastes from clustered mills and farms."],["4 · Digest & bottle","The hub turns waste into biogas, cleans it and fills cylinders."],["5 · Value out","Warm brooders, richer soil and live carbon data."]]},
+fr:{wa:"Envoyer sur WhatsApp",waMsg:"Prêt : appuyez sur le bouton pour nous l\'envoyer sur WhatsApp, ou appelez-nous.",nOut:"Perspectives",olTag:"Vidéo · De la démo à l'échelle commerciale",olH:"D'une démo de 1 000 L à trois hubs",olP:"Notre MVP de Ben Guerir devient un hub commercial de 3 000 m³, puis un réseau de trois hubs en année 5.",ol:[["Étape 1 · Démo","MVP de 1 000 L, embouteillage compris, Ben Guerir"],["Étape 2 · Commercial","Hub de 3 000 m³ à El Kelâa : 113 équivalents-bouteille de gaz par jour"],["Étape 3 · Perspectives","Trois hubs en année 5 : ≈19 M MAD de chiffre d'affaires par an"]],nHow:"Fonctionnement",nMvp:"MVP",nHub:"Hub commercial",nDash:"Tableau de bord",nPick:"Collecte",nOrder:"Commander",nTeam:"Équipe",
+heroTag:"Agro-énergie circulaire · Maroc",heroH:"Margines et fientes en entrée.<br><em>Gaz propre et sol fertile en sortie.</em>",heroP:"Nous collectons les margines des huileries et les fientes de volaille, les digérons ensemble et vendons du biométhane en bouteilles, un bio-fertilisant et des données carbone vérifiées par capteurs.",
+ctaOrder:"Commander du biogaz",ctaPick:"Demander une collecte",ctaFilm:"Voir comment ça marche",callUs:"Appel ou WhatsApp :",heroCap:"Aujourd'hui : les huileries rejettent des margines toxiques, les élevages achètent du gaz et les sols s'appauvrissent.",
+pTag:"Le problème",pH:"Deux déchets, un cycle brisé",pP:"Les filières oléicole et avicole marocaines croissent vite. Leurs déchets et leurs factures d'énergie aussi.",
+fTag:"Vidéo animée",fH:"Des déchets aux watts en 30 secondes",
+hTag:"Fonctionnement",hH:"Cinq étapes, une boucle",hP:"20 % de margines et 80 % de fientes, équilibrés à un rapport C:N de 26 à 34, digérés sans oxygène.",
+mTag:"Produit minimum viable · Ben Guerir",mH:"Le pilote de 1 000 L, avec embouteillage",mP:"Notre MVP prouve toute la chaîne à petite échelle : mélange, digestion, épuration H₂S, lavage du CO₂, remplissage basse pression, séparation du fertilisant et capteurs en direct.",
+mDiag:"Conception du système : cinq modules, de l'entrée des déchets au gaz, au fertilisant et aux données.",mPhoto:"Maquette conceptuelle de l'unité test 01, inspirée de l'unité utilisée au Nigeria.",mBud:"Budget du MVP : 20 000 MAD",mBudN:"Lignes ambre = nouveautés : l'embouteillage ajoute 8 000 MAD aux 12 000 MAD initiaux. Production attendue ≈ 0,5 m³ de biogaz par jour.",
+cTag:"Hub commercial à grande échelle",cH:"Un hub de 3 000 m³ par bassin de déchets",cP:"Hub centralisé près d'El Kelâa des Sraghna / Ben Guerir : 20 t de fientes + 5 m³ de margines par jour, épurés et comprimés en bouteilles.",
+cEcon:"Économie en régime de croisière, année 1 (MAD)",cScen:"Le retour sur investissement dépend du prix du gaz",cScenP:"Prix par équivalent énergétique d'une bouteille de butane de 12 kg. Les ménages paient 50 MAD le butane subventionné ; l'État ajoute environ 78 MAD par bouteille (avril 2026).",
+cNote:"Tous les chiffres du hub sont des projections fondées sur des rendements publiés et des hypothèses explicites ; ils seront mis à jour avec les résultats du MVP.",
+dTag:"Prototype · Tableau de bord IoT",dH:"Chaque hub, en direct",dP:"Des capteurs solaires mesurent le débit de gaz, le pH, la température, le stock de fertilisant et les crédits carbone. Les demandes de collecte et les commandes passées sur ce site apparaissent ici en temps réel.",
+dChart:"Production de gaz, 24 dernières mesures",dDemo:"Données de démonstration : capteurs simulés",dPick:"Dernières demandes de collecte",dOrd:"Dernières commandes de gaz",
+dGas:"Biogaz aujourd'hui",dPh:"pH du digesteur",dTemp:"Température",dFert:"Stock de fertilisant",dCo2:"Crédits carbone (mois)",
+kTag:"Pour huileries et élevages",kH:"Demandez une collecte gratuite",kP:"Indiquez la quantité de déchets. Nous confirmons l'heure de collecte par téléphone sous 24 h.",
+kS:["Indiquez le type et la quantité de déchets","Nous confirmons l'heure par téléphone","Notre citerne ou benne collecte sur place","Vos déchets deviennent gaz et fertilisant"],
+fType:"Type de déchet",wOmw:"Margines (eaux de végétation)",wMan:"Fientes / litière de volaille",fName:"Votre nom",fOrg:"Nom de l'huilerie ou de la ferme",fQty:"Quantité",fUnit:"Unité",fReg:"Région",fPhone:"Téléphone",fDate:"Date souhaitée",fSlot:"Créneau souhaité",fSend:"Envoyer la demande",
+slots:["Matin (8–12 h)","Après-midi (12–17 h)","Indifférent"],regs:["Ben Guerir","El Kelâa des Sraghna","Marrakech","Souss-Massa"],
+pOk:"Merci. Demande enregistrée : nous vous appellerons pour confirmer l'heure.",pLocal:"Enregistré sur cet appareil pour la démo : nous vous appellerons.",err:"Veuillez remplir tous les champs.",
+oTag:"Gaz en tant que service",oH:"Commandez des bouteilles de biogaz",oP:"Biométhane propre et épuré, livré et raccordé par notre technicien. Paiement à la livraison.",
+oSafe:"Nos bouteilles sont des bouteilles acier haute pression certifiées. Seuls nos techniciens les raccordent et les échangent.",oCall:"Commander par téléphone",
+oWho:"Je suis…",whos:["Élevage avicole","Hammam","Restaurant / boulangerie","Ménage"],oProd:"Bouteille",oQty:"Nombre de bouteilles",oAddr:"Adresse de livraison",oTot:"Total estimé",oSend:"Commander",
+oOk:"Commande reçue. Nous vous appellerons pour confirmer la livraison.",
+prods:[["Bouteille pro · 13 kg de biométhane","≈ l'énergie d'une bouteille de butane de 12 kg",110],["Bouteille foyer · 6,5 kg","≈ la moitié d'une bouteille de 12 kg",30]],
+tTag:"Marché",tH:"Jusqu'où cela peut aller",vH:"Ce que chaque client y gagne",
+mk:[["TAM","11,8 Mds MAD/an","Marché marocain du butane 12 kg : 235,7 millions de bouteilles en 2024 à 50 MAD"],["SAM","≈ 589 M MAD/an","Gaz productible à partir de toutes les fientes de poulet de chair et margines du Maroc, à 110 MAD l'équivalent bouteille"],["SOM","≈ 19 M MAD/an","Trois hubs en année 5 : Ben Guerir, El Kelâa des Sraghna, Souss-Massa"]],
+val:[["Huileries","Évacuation légale et gratuite des margines"],["Élevages","Chauffage nocturne moins cher, fientes enlevées"],["Hammams et restaurants","Gaz non subventionné moins cher"],["Agriculteurs","Bio-fertilisant certifié"],["Exportateurs","Données carbone vérifiées par capteurs"]],
+tmTag:"Équipe",tmH:"Ingénierie, science du sol et finance",tmP:"Nous nous sommes rencontrés en Master à l'UM6P Africa Business School, en cours d'entrepreneuriat. Nos parcours différents ont donné naissance à Waste2Watts.",
+team:[["Olufemi Soole","Cofondateur · Ingénierie et supply chain","Génie agricole et prototypage ; supply chain chez Nestlé Maroc ; liens avec les huileries."],["Emmanuel Atilola","Cofondateur · Science du sol et finance","Pédologue, optimise le bio-fertilisant ; tarification et économie unitaire issues de la finance."],["Pr Saida Tayibi","Conseillère scientifique","College of Agricultural Sciences, UM6P. Encadre notre recherche et la validation en laboratoire."]],
+foot:"Site prototype · Présentation de startup en Master",
+flow:[["Collecter","Margines et fientes des huileries et élevages regroupés."],["Mélanger","Mélange 20:80 à C:N 26–34 dans la cuve de pré-mélange."],["Digérer","Le digesteur isolé transforme le mélange en biogaz, sans oxygène."],["Épurer et embouteiller","H₂S et CO₂ retirés, gaz comprimé en bouteilles."],["Valoriser","Gaz pour les éleveuses, fertilisant pour les champs, données pour les acheteurs."]],
+stats:[["2,0 Mt","Olives récoltées au Maroc en 2025-26 (+111 %)","Ministère de l'Agriculture via Industries.ma","https://industries.ma/olives-le-maroc-retrouve-les-2-millions-de-tonnes/"],["≈685 000 m³","Margines produites au Maroc chaque année","EEET (2023), d'après Massadeh et al.","https://yadda.icm.edu.pl/yadda/element/bwmeta1.element.baztech-08511079-7292-4130-ac67-a7e26bed0a36/c/30_Ghizlane_Study_EEET_2023_5.pdf"],["8 929","Élevages de poulet de chair ; 542 M de poussins en 2025","FISA via Morocco World News","https://www.moroccoworldnews.com/2026/04/288437/moroccans-now-eat-23-6-kg-of-poultry-per-person-annually/"],["10k–500k MAD","Amende pour rejet illégal, loi sur l'eau 36-15","Challenge.ma, art. 98","https://www.challenge.ma/des-amendes-salees-attendent-les-unites-de-trituration-polluantes-289378/"]],
+kpi:[["113","équivalents-bouteille de gaz par jour"],["6,3 GWh","de chaleur propre par an"],["3 500 t","de bio-fertilisant par an"],["1 875 t","de CO₂e évitées par an"]],
+pl:[["Chiffre d'affaires","6,31 M"],["Coûts variables","−1,60 M"],["Coûts fixes","−1,74 M"],["EBITDA (47 %)","2,97 M"],["Investissement","16,3 M"],["Retour sur invest.","5,5 ans"]],
+scen:[["50 MAD","33,6 ans"],["75 MAD","10,7 ans"],["110 MAD (base)","5,5 ans"],["128 MAD","4,4 ans"]],
+bud:["Réacteur IBC 1 000 L, mélangeur 200 L et support","Épurateur H₂S éponge de fer, sac à gaz et brûleur","Télémétrie IoT solaire et débitmètres","Kit de séparation du bio-fertilisant","Plomberie, vannes, garde hydraulique et isolation","Logistique 30 jours et inoculum","Colonne de lavage CO₂ à l'eau","Petit compresseur à biogaz (≈10 bar)","2 petites bouteilles certifiées, détendeur et soupapes","Total"],
+hubs:["MVP Ben Guerir (1 000 L)","Hub El Kelâa (prévu)","Hub Souss-Massa (prévu)"],
+pending:"Appel à faire",confirm:"Fixer l'heure",none:"Rien pour l'instant : envoyez un formulaire ci-dessous pour le voir ici.",
+filmCap:[["1 · Huileries","Chaque saison, les huileries rejettent des margines qui polluent sols et eaux."],["2 · Élevages","Les fermes brûlent du gaz en bouteille chaque nuit et accumulent les fientes."],["3 · Collecte","Nos camions collectent les deux déchets auprès des huileries et fermes voisines."],["4 · Digérer et embouteiller","Le hub transforme les déchets en biogaz, l'épure et remplit les bouteilles."],["5 · Valeur créée","Éleveuses chauffées, sols plus riches et données carbone en direct."]]},
+ar:{wa:"أرسل عبر واتساب",waMsg:"جاهز: اضغط الزر لإرساله إلينا عبر واتساب، أو اتصل بنا.",nOut:"الآفاق",olTag:"فيديو · من النموذج التجريبي إلى الحجم التجاري",olH:"من نموذج 1000 لتر إلى ثلاث محطات",olP:"شاهد نموذجنا الأولي في ابن جرير يتحول إلى محطة تجارية بسعة 3000 م³، ثم شبكة من ثلاث محطات في السنة الخامسة.",ol:[["الخطوة 1 · النموذج","نموذج 1000 لتر مع التعبئة، ابن جرير"],["الخطوة 2 · التجاري","محطة 3000 م³ في قلعة السراغنة: 113 ما يعادل قنينة غاز يوميًا"],["الخطوة 3 · الآفاق","ثلاث محطات في السنة الخامسة: ≈19 مليون درهم إيرادات سنوية"]],nHow:"كيف نعمل",nMvp:"النموذج الأولي",nHub:"المحطة التجارية",nDash:"لوحة المتابعة",nPick:"جمع النفايات",nOrder:"اطلب الغاز",nTeam:"الفريق",
+heroTag:"طاقة زراعية دائرية · المغرب",heroH:"نفايات المعاصر والدواجن تدخل.<br><em>غاز نظيف وتربة غنية تخرج.</em>",heroP:"نجمع المرجان (مياه معاصر الزيتون) وفضلات الدواجن، ونهضمها معًا، ونبيع غاز الميثان الحيوي في قنينات، وسمادًا حيويًا، وبيانات كربون موثقة بأجهزة الاستشعار.",
+ctaOrder:"اطلب الغاز الحيوي",ctaPick:"اطلب جمع النفايات",ctaFilm:"شاهد كيف نعمل",callUs:"اتصل أو واتساب:",heroCap:"اليوم: المعاصر ترمي مياهًا سامة، ومزارع الدواجن تشتري الغاز، والتربة تفقد خصوبتها.",
+pTag:"المشكلة",pH:"نفايتان ودورة مكسورة",pP:"قطاعا الزيتون والدواجن في المغرب ينموان بسرعة، ومعهما تنمو النفايات وفواتير الطاقة.",
+fTag:"فيديو متحرك",fH:"من النفايات إلى الطاقة في 30 ثانية",
+hTag:"كيف نعمل",hH:"خمس خطوات وحلقة واحدة",hP:"20٪ مرجان و80٪ فضلات دواجن، بنسبة كربون إلى نيتروجين بين 26 و34، تُهضم دون أكسجين.",
+mTag:"النموذج الأولي · ابن جرير",mH:"وحدة تجريبية سعتها 1000 لتر مع التعبئة",mP:"يُثبت نموذجنا الأولي السلسلة كاملة على نطاق صغير: الخلط، الهضم، إزالة كبريتيد الهيدروجين، غسل ثاني أكسيد الكربون، التعبئة بضغط منخفض، فصل السماد، وأجهزة استشعار مباشرة.",
+mDiag:"تصميم النظام: خمس وحدات من استقبال النفايات إلى الغاز والسماد والبيانات.",mPhoto:"نموذج تصوري للوحدة التجريبية 01، مستوحى من الوحدة التي عملنا بها في نيجيريا.",mBud:"ميزانية النموذج الأولي: 20,000 درهم",mBudN:"الأسطر الكهرمانية جديدة: التعبئة تضيف 8,000 درهم إلى ميزانية 12,000 درهم الأصلية. الإنتاج المتوقع ≈ 0.5 م³ من الغاز الحيوي يوميًا.",
+cTag:"المحطة التجارية الكاملة",cH:"محطة واحدة بسعة 3000 م³ لكل تجمع نفايات",cP:"محطة مركزية قرب قلعة السراغنة / ابن جرير: 20 طنًا من فضلات الدواجن و5 م³ من المرجان يوميًا، تُنقّى وتُضغط في قنينات.",
+cEcon:"اقتصاديات السنة الأولى في وضع مستقر (درهم)",cScen:"مدة الاسترداد تتوقف على سعر الغاز",cScenP:"السعر لكل ما يعادل طاقة قنينة بوطان 12 كغ. تدفع الأسر 50 درهمًا للبوطان المدعوم، وتضيف الدولة نحو 78 درهمًا لكل قنينة (أبريل 2026).",
+cNote:"كل أرقام المحطة توقعات مبنية على مردودات منشورة وافتراضات معلنة، وستُحدَّث بنتائج النموذج الأولي.",
+dTag:"نموذج أولي · لوحة إنترنت الأشياء",dH:"كل محطة، مباشرة",dP:"أجهزة استشعار تعمل بالطاقة الشمسية تسجل تدفق الغاز ودرجة الحموضة والحرارة ومخزون السماد وأرصدة الكربون. طلبات الجمع وطلبات الغاز من هذا الموقع تظهر هنا فورًا.",
+dChart:"إنتاج الغاز، آخر 24 قراءة",dDemo:"بيانات تجريبية: أجهزة استشعار محاكاة",dPick:"آخر طلبات الجمع",dOrd:"آخر طلبات الغاز",
+dGas:"الغاز الحيوي اليوم",dPh:"حموضة الهاضم",dTemp:"الحرارة",dFert:"مخزون السماد",dCo2:"أرصدة الكربون (الشهر)",
+kTag:"لمعاصر الزيتون ومزارع الدواجن",kH:"اطلب جمعًا مجانيًا للنفايات",kP:"أخبرنا بكمية نفاياتك، ونؤكد موعد الجمع هاتفيًا خلال 24 ساعة.",
+kS:["أرسل نوع النفايات وكميتها","نؤكد موعد الجمع هاتفيًا","تجمع شاحنتنا النفايات من موقعك","تتحول نفاياتك إلى غاز وسماد"],
+fType:"نوع النفايات",wOmw:"المرجان (مياه معاصر الزيتون)",wMan:"فضلات الدواجن",fName:"الاسم",fOrg:"اسم المعصرة أو المزرعة",fQty:"الكمية",fUnit:"الوحدة",fReg:"الجهة",fPhone:"الهاتف",fDate:"التاريخ المفضل",fSlot:"الوقت المفضل",fSend:"أرسل طلب الجمع",
+slots:["صباحًا (8–12)","بعد الظهر (12–17)","أي وقت"],regs:["ابن جرير","قلعة السراغنة","مراكش","سوس ماسة"],
+pOk:"شكرًا. تم حفظ الطلب، وسنتصل بك لتأكيد موعد الجمع.",pLocal:"تم الحفظ على هذا الجهاز للعرض، وسنتصل بك للتأكيد.",err:"يرجى ملء جميع الحقول.",
+oTag:"الغاز كخدمة",oH:"اطلب قنينات الغاز الحيوي",oP:"ميثان حيوي نظيف ومنقّى، يوصله ويركّبه تقنيّنا. الدفع عند التسليم.",
+oSafe:"قنيناتنا فولاذية معتمدة عالية الضغط، ولا يركّبها أو يستبدلها إلا تقنيو Waste2Watts.",oCall:"اتصل للطلب",
+oWho:"أنا…",whos:["مزرعة دواجن","حمّام","مطعم / مخبزة","أسرة"],oProd:"القنينة",oQty:"عدد القنينات",oAddr:"عنوان التسليم",oTot:"المجموع التقديري",oSend:"أرسل الطلب",
+oOk:"تم استلام الطلب، وسنتصل بك لتأكيد التسليم.",
+prods:[["قنينة مهنية · 13 كغ ميثان حيوي","≈ طاقة قنينة بوطان 12 كغ",110],["قنينة منزلية · 6.5 كغ","≈ نصف قنينة 12 كغ",30]],
+tTag:"السوق",tH:"إلى أي حد يمكن أن نكبر",vH:"ما يربحه كل زبون",
+mk:[["السوق الإجمالي","11.8 مليار درهم/سنة","سوق البوطان 12 كغ في المغرب: 235.7 مليون قنينة سنة 2024 بسعر 50 درهمًا"],["السوق المتاح","≈ 589 مليون درهم/سنة","الغاز الممكن إنتاجه من كل فضلات الدجاج اللاحم والمرجان في المغرب، بسعر 110 دراهم لما يعادل القنينة"],["الحصة المستهدفة","≈ 19 مليون درهم/سنة","ثلاث محطات في السنة الخامسة: ابن جرير، قلعة السراغنة، سوس ماسة"]],
+val:[["معاصر الزيتون","تخلص قانوني ومجاني من المرجان"],["مزارع الدواجن","تدفئة ليلية أرخص وإزالة الفضلات"],["الحمّامات والمطاعم","غاز غير مدعوم بسعر أقل"],["الفلاحون","سماد حيوي معتمد"],["المصدّرون","بيانات كربون موثقة بأجهزة الاستشعار"]],
+tmTag:"الفريق",tmH:"هندسة وعلوم التربة ومالية",tmP:"التقينا في برنامج الماستر بكلية إفريقيا للأعمال التابعة لجامعة محمد السادس متعددة التخصصات، في مادة ريادة الأعمال. اختلاف تكويننا أنجب Waste2Watts.",
+team:[["Olufemi Soole","شريك مؤسس · الهندسة وسلسلة الإمداد","هندسة زراعية وتصنيع النماذج؛ سلسلة الإمداد في نستله المغرب؛ صلات بالمعاصر المحلية."],["Emmanuel Atilola","شريك مؤسس · علوم التربة والمالية","عالم تربة يطوّر السماد الحيوي؛ خبرة مالية في التسعير واقتصاديات الوحدة."],["أ. سعيدة الطيبي","مستشارة بحثية","كلية العلوم الزراعية، جامعة محمد السادس متعددة التخصصات. تؤطر بحثنا والتحقق المخبري."]],
+foot:"موقع نموذجي · عرض مشروع ناشئ في الماستر",
+flow:[["الجمع","المرجان وفضلات الدواجن من المعاصر والمزارع المتقاربة."],["الخلط","خليط 20:80 بنسبة C:N بين 26 و34 في خزان الخلط."],["الهضم","هاضم معزول يحوّل الخليط إلى غاز حيوي دون أكسجين."],["التنقية والتعبئة","إزالة H₂S وCO₂ وضغط الغاز في قنينات."],["الاستعمال","الغاز للمدافئ، والسماد للحقول، والبيانات للمشترين."]],
+stats:[["2.0 مليون طن","زيتون جُني في المغرب موسم 2025-26 (+111٪)","وزارة الفلاحة عبر Industries.ma","https://industries.ma/olives-le-maroc-retrouve-les-2-millions-de-tonnes/"],["≈685,000 م³","من المرجان ينتجها المغرب سنويًا","EEET (2023) نقلًا عن Massadeh وآخرين","https://yadda.icm.edu.pl/yadda/element/bwmeta1.element.baztech-08511079-7292-4130-ac67-a7e26bed0a36/c/30_Ghizlane_Study_EEET_2023_5.pdf"],["8,929","مزرعة دجاج لاحم؛ 542 مليون كتكوت سنة 2025","FISA عبر Morocco World News","https://www.moroccoworldnews.com/2026/04/288437/moroccans-now-eat-23-6-kg-of-poultry-per-person-annually/"],["10 آلاف–500 ألف درهم","غرامة الصرف غير القانوني حسب قانون الماء 36-15","Challenge.ma، المادة 98","https://www.challenge.ma/des-amendes-salees-attendent-les-unites-de-trituration-polluantes-289378/"]],
+kpi:[["113","ما يعادل قنينة من الغاز يوميًا"],["6.3 جيجاواط ساعة","حرارة نظيفة سنويًا"],["3,500 طن","سماد حيوي سنويًا"],["1,875 طن","مكافئ CO₂ يُتجنَّب سنويًا"]],
+pl:[["الإيرادات","6.31 مليون"],["التكاليف المتغيرة","−1.60 مليون"],["التكاليف الثابتة","−1.74 مليون"],["الأرباح قبل الفوائد (47٪)","2.97 مليون"],["الاستثمار","16.3 مليون"],["مدة الاسترداد","5.5 سنوات"]],
+scen:[["50 درهمًا","33.6 سنة"],["75 درهمًا","10.7 سنوات"],["110 دراهم (الأساس)","5.5 سنوات"],["128 درهمًا","4.4 سنوات"]],
+bud:["مفاعل IBC سعة 1000 لتر وخلاط 200 لتر وحامل","منقّي H₂S بإسفنج الحديد وكيس غاز وموقد","قياس عن بعد شمسي وحساسات تدفق","عدة فصل السماد الحيوي","أنابيب وصمامات ومصيدة ضغط وعزل","لوجستيك 30 يومًا ولقاح البداية","عمود غسل CO₂ بالماء","ضاغط صغير للغاز الحيوي (≈10 بار)","قنينتان صغيرتان معتمدتان مع منظم وصمامات أمان","المجموع"],
+hubs:["النموذج الأولي ابن جرير (1000 لتر)","محطة قلعة السراغنة (مخطط لها)","محطة سوس ماسة (مخطط لها)"],
+pending:"في انتظار الاتصال",confirm:"حدد الموعد",none:"لا شيء بعد: أرسل أحد النماذج أدناه لتراه هنا.",
+filmCap:[["1 · معاصر الزيتون","كل موسم، تطرح المعاصر المرجان الذي يلوث التربة والماء."],["2 · مزارع الدواجن","تحرق المزارع غاز القنينات كل ليلة وتتكدس الفضلات."],["3 · الجمع","تجمع شاحناتنا النفايتين من المعاصر والمزارع المتقاربة."],["4 · الهضم والتعبئة","تحوّل المحطة النفايات إلى غاز حيوي، تنقّيه وتملأ القنينات."],["5 · القيمة","مدافئ دافئة وتربة أغنى وبيانات كربون مباشرة."]]}
+};
+const BUD=[2400,2200,2800,1700,1500,1400,1500,4500,2000];
+let L="en";try{L=localStorage.getItem("w2w-lang")||"en"}catch(e){}
+const $=i=>document.getElementById(i),esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const fmt=n=>Math.round(n).toLocaleString(L==="fr"?"fr-FR":"en-US");
+function opts(sel,arr){const v=sel.selectedIndex;sel.innerHTML=arr.map((t,i)=>`<option value="${i}">${esc(t)}</option>`).join("");if(v>=0)sel.selectedIndex=v}
+function render(){
+  const t=T[L];document.documentElement.lang=L;document.documentElement.dir=L==="ar"?"rtl":"ltr";
+  document.querySelectorAll("[data-t]").forEach(e=>{const v=t[e.dataset.t];if(v==null)return;if(e.hasAttribute("data-html"))e.innerHTML=v;else e.textContent=v});
+  document.querySelectorAll(".lang button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.l===L));
+  $("stats").innerHTML=t.stats.map((s,i)=>`<div class="st${i%2?" a":""}"><b>${esc(s[0])}</b><p>${esc(s[1])}</p><small><a href="${s[3]}">${esc(s[2])}</a></small></div>`).join("");
+  $("flow").innerHTML=t.flow.map((s,i)=>`<div class="fs${i>2?" o":""}"><div class="n">${i+1}</div><h3>${esc(s[0])}</h3><p>${esc(s[1])}</p></div>`).join("");
+  const tot=BUD.reduce((a,b)=>a+b,0);
+  $("bud").innerHTML=t.bud.map((s,i)=>{const v=i<BUD.length?BUD[i]:tot;return `<div class="row${i>=6&&i<9?" new":""}"><span>${esc(s)}</span><span dir="ltr">${fmt(v)} MAD</span>${i<BUD.length?`<div class="bar"><span style="width:${v/4500*100}%"></span></div>`:""}</div>`}).join("");
+  $("kpis").innerHTML=t.kpi.map(k=>`<div class="kp"><b>${esc(k[0])}</b><span>${esc(k[1])}</span></div>`).join("");
+  $("pl").innerHTML=t.pl.map((r,i)=>`<div class="row" style="${i===3?"color:var(--em);font-weight:700":""}${i===5?";font-weight:700":""}"><span>${esc(r[0])}</span><span dir="ltr">${esc(r[1])}</span></div>`).join("");
+  const yrs=[33.6,10.7,5.5,4.4];
+  $("scen").innerHTML=t.scen.map((s,i)=>`<div class="sb${i===2?" hi":""}"><span>${esc(s[0])}</span><i><span style="width:${Math.min(100,yrs[i]/35*100)}%"></span></i><span dir="ltr">${esc(s[1])}</span></div>`).join("");
+  $("kSteps").innerHTML=t.kS.map(s=>`<li>${esc(s)}</li>`).join("");
+  opts($("pReg"),t.regs);opts($("oReg"),t.regs);opts($("pSlot"),t.slots);opts($("oWho"),t.whos);opts($("oProd"),t.prods.map(p=>`${p[0]} · ${p[2]} MAD`));
+  $("prods").innerHTML=t.prods.map(p=>`<div class="prod"><div class="cy"></div><div><strong>${esc(p[0])}</strong><div class="note">${esc(p[1])}</div></div><b dir="ltr">${p[2]} MAD</b></div>`).join("");
+  $("mk").innerHTML=t.mk.map(m=>`<div><span>${esc(m[0])}</span><b>${esc(m[1])}</b><p style="margin:0">${esc(m[2])}</p></div>`).join("");
+  $("ol").innerHTML=t.ol.map(o=>`<div><b>${esc(o[0])}</b><span>${esc(o[1])}</span></div>`).join("");
+  $("val").innerHTML=t.val.map(v=>`<div><b>${esc(v[0])}</b>${esc(v[1])}</div>`).join("");
+  const pics=["team1.jpg","team2.jpg",null];
+  $("tm").innerHTML=t.team.map((p,i)=>`<div class="tp">${pics[i]?`<img class="av" src="${pics[i]}" alt="${esc(p[0])}" width="96" height="96">`:`<div class="av">ST</div>`}<h3>${esc(p[0])}</h3><p class="r">${esc(p[1])}</p><p>${esc(p[2])}</p></div>`).join("");
+  $("dsel").innerHTML=t.hubs.map((h,i)=>`<button data-h="${i}" aria-pressed="${i===hub}">${esc(h)}</button>`).join("");
+  total();drawDash();feeds();cap();
+}
+document.querySelector(".lang").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;L=b.dataset.l;try{localStorage.setItem("w2w-lang",L)}catch(_){}render()});
+
+/* film */
+let sc=1,playing=true,tick=0;const DUR=60;
+function cap(){const c=T[L].filmCap[sc-1];$("cap").innerHTML=`<b>${esc(c[0])}</b>${esc(c[1])}`}
+function show(n){sc=n;tick=0;$("scene").setAttribute("class","s"+n);document.querySelectorAll("#chap span").forEach((s,i)=>s.style.width=i<n-1?"100%":"0");cap()}
+const filmT=setInterval(()=>{if(!playing)return;tick++;const s=document.querySelectorAll("#chap span")[sc-1];if(s)s.style.width=(tick/DUR*100)+"%";if(tick>=DUR)show(sc%5+1)},100);
+$("play").addEventListener("click",()=>{playing=!playing;$("play").textContent=playing?"❚❚":"▶";$("play").setAttribute("aria-label",playing?"Pause":"Play")});
+$("chap").addEventListener("click",e=>{const i=[...$("chap").children].indexOf(e.target.closest("i"));if(i>=0)show(i+1)});
+
+/* dashboard (simulated sensors) */
+let hub=0;const HUB=[{gas:0.48,unit:"m³",fert:0.012,co2:0.004,temp:33},{gas:3050,unit:"m³",fert:9.6,co2:5.1,temp:37},{gas:2900,unit:"m³",fert:9.1,co2:4.8,temp:36}];
+const hist=HUB.map(h=>Array.from({length:24},(_,i)=>h.gas*(0.9+0.2*Math.sin(i/3)+Math.random()*0.05)));
+const live={ph:7.1,temp:0};
+function drawDash(){
+  const t=T[L],h=HUB[hub],last=hist[hub][23],d=new Date().getDate();
+  const cards=[[t.dGas,(h.gas<10?last.toFixed(2):fmt(last))+" "+h.unit,"live"],[t.dPh,live.ph.toFixed(2),"live"],[t.dTemp,(h.temp+live.temp).toFixed(1)+" °C","live"],[t.dFert,(h.fert<1?(h.fert*1000*d).toFixed(0)+" kg":fmt(h.fert*d)+" t"),""],[t.dCo2,(h.co2<1?(h.co2*d).toFixed(2):fmt(h.co2*d))+" tCO₂e",""]];
+  $("dg").innerHTML=cards.map(c=>`<div class="dc ${c[2]}"><span>${esc(c[0])}</span><b dir="ltr">${esc(c[1])}</b><small>${esc(T[L].dDemo)}</small></div>`).join("");
+  const svg=$("spark"),W=svg.clientWidth||600,H=180,a=hist[hub],mx=Math.max(...a)*1.05,mn=Math.min(...a)*0.95;
+  const pts=a.map((v,i)=>[i/(a.length-1)*(W-20)+10,H-10-(v-mn)/(mx-mn||1)*(H-30)]);
+  svg.setAttribute("viewBox",`0 0 ${W} ${H}`);
+  svg.innerHTML=`<path d="M${pts.map(p=>p.join(",")).join(" L")} L${W-10},${H} L10,${H}Z" fill="rgba(227,162,26,.18)"/><polyline points="${pts.map(p=>p.join(",")).join(" ")}" fill="none" stroke="#e3a21a" stroke-width="3"/><circle cx="${pts[23][0]}" cy="${pts[23][1]}" r="5" fill="#3fdc8b"/>`;
+}
+$("dsel").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;hub=+b.dataset.h;$("dsel").querySelectorAll("button").forEach(x=>x.setAttribute("aria-pressed",x===b));drawDash()});
+const dashT=setInterval(()=>{hist.forEach((a,i)=>{a.shift();a.push(HUB[i].gas*(0.92+Math.random()*0.16))});live.ph=6.95+Math.random()*0.3;live.temp=(Math.random()-.5)*0.6;drawDash()},2500);
+const spro=new ResizeObserver(()=>drawDash());spro.observe($("spark"));
+
+/* data: db when available, else this device */
+let db=null,pick=[],ord=[];
+function local(k){try{return JSON.parse(localStorage.getItem(k)||"[]")}catch(e){return[]}}
+function saveLocal(k,v){try{const a=local(k);a.unshift(v);localStorage.setItem(k,JSON.stringify(a.slice(0,20)))}catch(e){}}
+pick=local("w2w-pick");ord=local("w2w-ord");
+function feeds(){
+  const t=T[L];
+  const li=(arr,kind)=>arr.length?arr.slice(0,6).map(r=>{
+    const left=kind==="p"?`${esc(r.org)} · ${esc(r.qty)} ${esc(r.unit)} ${r.type==="omw"?"OMW":"manure"} · ${esc(t.regs[r.reg]||"")}`:`${esc(r.name)} · ${esc(r.qty)} × ${esc((t.prods[r.prod]||[""])[0])} · ${esc(t.regs[r.reg]||"")}`;
+    const right=r.time?`<span>✓ ${esc(r.time)}</span>`:(db&&r.id&&kind==="p"?`<span><input type="time" aria-label="Pickup time" data-id="${esc(r.id)}"> <button data-id="${esc(r.id)}">${esc(t.confirm)}</button></span>`:`<span style="color:var(--amb)">${esc(t.pending)}</span>`);
+    return `<li><span>${left}</span>${right}</li>`}).join(""):`<li>${esc(t.none)}</li>`;
+  $("fPick").innerHTML=li(pick,"p");$("fOrd").innerHTML=li(ord,"o");
+}
+$("fPick").addEventListener("click",async e=>{const b=e.target.closest("button");if(!b||!db)return;const inp=$("fPick").querySelector(`input[data-id="${CSS.escape(b.dataset.id)}"]`);if(!inp||!inp.value)return;try{await db.doc("pickups/"+b.dataset.id).update({time:inp.value})}catch(err){}});
+
+function total(){const p=T[L].prods[+$("oProd").value||0],q=Math.max(1,+$("oQty").value||1);$("oTotal").textContent=fmt(p[2]*q)+" MAD"}
+$("oProd").addEventListener("change",total);$("oQty").addEventListener("input",total);
+const today=new Date();$("pDate").min=`${today.getFullYear()}-${String(today.getMonth()+1).padStart(2,"0")}-${String(today.getDate()).padStart(2,"0")}`;
+
+async function submit(form,okId,coll,lk,data,arr){
+  const ok=$(okId);
+  if([...form.querySelectorAll("[required]")].some(i=>!i.value.trim())){ok.textContent=T[L].err;ok.classList.add("show");return}
+  data.at=Date.now();let saved=false;
+  if(db){try{await db.collection(coll).add(data);saved=true}catch(err){}}
+  if(!saved){saveLocal(lk,data);arr.unshift(data)}
+  const t=T[L],isP=okId==="pOk";
+  const txt=isP?`Waste2Watts pickup request: ${data.type==="omw"?"olive mill wastewater":"poultry manure"}, ${data.qty} ${data.unit}, ${t.regs[data.reg]}, ${data.org} (${data.name}, ${data.phone}), date ${data.date||"-"}, ${t.slots[data.slot]}`:`Waste2Watts gas order: ${data.qty} x ${t.prods[data.prod][0]}, ${t.whos[data.who]}, ${t.regs[data.reg]}, ${data.addr} (${data.name}, ${data.phone})`;
+  ok.textContent=saved?t[isP?"pOk":"oOk"]:t.waMsg;
+  if(!saved){const a=document.createElement("a");a.className="btn g";a.style.marginTop="10px";a.href="https://wa.me/21269365964?text="+encodeURIComponent(txt);a.target="_blank";a.rel="noopener";a.textContent=t.wa;ok.append(document.createElement("br"),a)}
+  ok.classList.add("show");
+  form.reset();if(form.id==="fo"){$("oQty").value=4}total();feeds();
+}
+$("fp").addEventListener("submit",e=>{e.preventDefault();submit(e.target,"pOk","pickups","w2w-pick",{type:document.querySelector("input[name=wt]:checked").value,name:$("pName").value.trim(),org:$("pOrg").value.trim(),qty:Math.max(1,+$("pQty").value),unit:$("pUnit").value,reg:+$("pReg").value,phone:$("pPhone").value.trim(),date:$("pDate").value,slot:+$("pSlot").value},pick)});
+$("fo").addEventListener("submit",e=>{e.preventDefault();submit(e.target,"oOk","orders","w2w-ord",{who:+$("oWho").value,prod:+$("oProd").value,qty:Math.max(1,+$("oQty").value),name:$("oName").value.trim(),phone:$("oPhone").value.trim(),reg:+$("oReg").value,addr:$("oAddr").value.trim()},ord)});
+
+render();
+(async()=>{
+  try{db=await window.claude?.use?.("db")}catch(e){db=null}
+  if(!db)return;
+  const loc=(arr)=>arr.filter(r=>!r.id);
+  db.collection("pickups").orderBy("at","desc").limit(12).onSnapshot(s=>{pick=s.docs.map(d=>({id:d.id,...d.data()})).concat(loc(pick)).slice(0,12);feeds()},()=>{});
+  db.collection("orders").orderBy("at","desc").limit(12).onSnapshot(s=>{ord=s.docs.map(d=>({id:d.id,...d.data()})).concat(loc(ord)).slice(0,12);feeds()},()=>{});
+})();
+}
+</script>
+
+</body>
+</html>
